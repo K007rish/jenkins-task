@@ -1,0 +1,8 @@
+echo "===== Jenkins & Java Verification ====="
+echo "Jenkins User: $(whoami)"
+echo "Jenkins Home: $JENKINS_HOME"
+echo "--------------------------------------"
+echo "Java Version:"
+java -version
+echo "--------------------------------------"
+echo "Jenkins Job executed successfully!"
